@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CloudSync – Microsoft Solutions Partner. Reimagine the modern workplace with Microsoft 365, Teams, Azure, Copilot AI, and enterprise security consulting." />
+  <meta name="keywords" content="Microsoft 365 consulting, Modern Workplace, Teams collaboration, Azure, Copilot AI, Security Compliance, Managed IT Services" />
+  <meta property="og:title" content="CloudSync | Microsoft Solutions Partner" />
+  <meta property="og:description" content="Transform your workplace with Microsoft 365, Copilot AI, and enterprise-grade security." />
+  <meta property="og:type" content="website" />
+  <title>CloudSync | Microsoft Solutions Partner</title>
+
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary:   '#0078d4',
+            'primary-dark': '#005a9e',
+            accent:    '#ff6b35',
+            'accent-dark': '#e55a25',
+            navy:      '#0d1b3e',
+            'dark-bg': '#050d1f',
+            'card-dark': '#0f1e40',
+          },
+          fontFamily: {
+            sans: ['Segoe UI', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="font-sans bg-white text-gray-900 antialiased">
+
+  <!-- ═══════════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════════ -->
+  <header id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 lg:h-20">
+
+        <!-- Logo -->
+        <a href="#" class="flex items-center gap-3 group">
+          <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-primary to-blue-400 flex items-center justify-center shadow-lg group-hover:shadow-primary/40 transition-shadow">
+            <i class="fa-solid fa-cloud text-white text-sm"></i>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-white font-bold text-xl tracking-tight">CloudSync</span>
+            <span class="block text-blue-300 text-xs font-medium tracking-widest uppercase">Microsoft Solutions Partner</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav -->
+        <ul class="hidden lg:flex items-center gap-1">
+          <li><a href="#services"   class="nav-link text-blue-100 hover:text-white px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-white/10">Services</a></li>
+          <li><a href="#vision"     class="nav-link text-blue-100 hover:text-white px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-white/10">Solutions</a></li>
+          <li><a href="#case-studies" class="nav-link text-blue-100 hover:text-white px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-white/10">Case Studies</a></li>
+          <li><a href="#process"    class="nav-link text-blue-100 hover:text-white px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-white/10">Process</a></li>
+          <li><a href="#footer"     class="nav-link text-blue-100 hover:text-white px-4 py-2 rounded-lg text-sm font-medium transition-all hover:bg-white/10">About</a></li>
+        </ul>
+
+        <!-- CTA -->
+        <div class="hidden lg:flex items-center gap-3">
+          <a href="#contact" class="text-blue-100 hover:text-white text-sm font-medium transition-colors">Contact</a>
+          <a href="#contact" class="btn-accent px-5 py-2.5 rounded-lg text-white text-sm font-semibold shadow-lg">Get Started</a>
+        </div>
+
+        <!-- Hamburger -->
+        <button id="menu-toggle" class="lg:hidden text-white p-2 rounded-lg hover:bg-white/10 transition-colors" aria-label="Toggle menu">
+          <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden pb-4 border-t border-white/10 mt-2">
+        <ul class="flex flex-col gap-1 pt-3">
+          <li><a href="#services"    class="block text-blue-100 hover:text-white hover:bg-white/10 px-4 py-2.5 rounded-lg text-sm font-medium transition-all">Services</a></li>
+          <li><a href="#vision"      class="block text-blue-100 hover:text-white hover:bg-white/10 px-4 py-2.5 rounded-lg text-sm font-medium transition-all">Solutions</a></li>
+          <li><a href="#case-studies" class="block text-blue-100 hover:text-white hover:bg-white/10 px-4 py-2.5 rounded-lg text-sm font-medium transition-all">Case Studies</a></li>
+          <li><a href="#process"     class="block text-blue-100 hover:text-white hover:bg-white/10 px-4 py-2.5 rounded-lg text-sm font-medium transition-all">Process</a></li>
+          <li><a href="#contact"     class="btn-accent block text-center text-white px-4 py-2.5 rounded-lg text-sm font-semibold mt-2">Get Started</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- ═══════════════════════════════════════════════
+       1. HERO SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="hero" class="relative min-h-screen flex items-center overflow-hidden hero-bg">
+
+    <!-- Canvas particles -->
+    <canvas id="particles-canvas" class="absolute inset-0 z-0 opacity-40"></canvas>
+
+    <!-- Grid overlay -->
+    <div class="hero-grid absolute inset-0 z-0"></div>
+
+    <!-- Gradient orbs -->
+    <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl pointer-events-none z-0"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-purple-600/20 rounded-full blur-3xl pointer-events-none z-0"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-28 lg:py-0 w-full">
+      <div class="grid lg:grid-cols-2 gap-16 items-center">
+
+        <!-- Left: Copy -->
+        <div class="fade-in-up">
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-2 bg-white/10 border border-white/20 backdrop-blur-sm rounded-full px-4 py-1.5 mb-6">
+            <span class="w-2 h-2 bg-green-400 rounded-full animate-pulse"></span>
+            <span class="text-blue-200 text-xs font-semibold tracking-wider uppercase">Microsoft Solutions Partner 2024</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold text-white leading-tight mb-6">
+            Reimagine the<br />
+            <span class="gradient-text">Modern Workplace</span>
+          </h1>
+
+          <p class="text-blue-200 text-lg sm:text-xl leading-relaxed mb-8 max-w-xl">
+            Empower your workforce with Microsoft 365, AI-driven productivity tools, and
+            enterprise-grade security — built for the hybrid era. We help organizations unlock
+            human potential through intelligent technology.
+          </p>
+
+          <div class="flex flex-wrap gap-4 mb-12">
+            <a href="#services" class="btn-accent px-8 py-4 rounded-xl text-white font-semibold text-base shadow-xl hover:shadow-accent/30 transition-all flex items-center gap-2">
+              <i class="fa-solid fa-rocket"></i> Explore Solutions
+            </a>
+            <a href="#contact" class="px-8 py-4 rounded-xl border-2 border-white/30 text-white font-semibold text-base hover:bg-white/10 backdrop-blur-sm transition-all flex items-center gap-2">
+              <i class="fa-solid fa-calendar-check"></i> Talk to an Expert
+            </a>
+          </div>
+
+          <!-- Floating stat badges -->
+          <div class="flex flex-wrap gap-4">
+            <div class="stat-badge">
+              <i class="fa-solid fa-building text-primary text-sm"></i>
+              <span class="text-white font-bold">500+</span>
+              <span class="text-blue-300 text-xs">Enterprise Clients</span>
+            </div>
+            <div class="stat-badge">
+              <i class="fa-solid fa-star text-yellow-400 text-sm"></i>
+              <span class="text-white font-bold">98%</span>
+              <span class="text-blue-300 text-xs">Client Satisfaction</span>
+            </div>
+            <div class="stat-badge">
+              <i class="fa-solid fa-award text-green-400 text-sm"></i>
+              <span class="text-white font-bold">Gold</span>
+              <span class="text-blue-300 text-xs">MS Partner</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Illustration -->
+        <div class="hidden lg:flex justify-center items-center fade-in-right">
+          <div class="relative w-full max-w-lg">
+
+            <!-- Central device mockup -->
+            <div class="workplace-illustration">
+              <!-- Monitor frame -->
+              <div class="monitor-frame">
+                <div class="monitor-screen">
+                  <!-- Simulated Teams/M365 UI -->
+                  <div class="p-4 h-full flex flex-col gap-3">
+                    <div class="flex items-center gap-2 mb-1">
+                      <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                      <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                      <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                      <div class="flex-1 bg-white/10 rounded h-4 ml-4"></div>
+                    </div>
+                    <div class="grid grid-cols-3 gap-2 flex-1">
+                      <div class="col-span-1 flex flex-col gap-2">
+                        <div class="app-icon-mini bg-blue-500">
+                          <i class="fa-brands fa-microsoft text-white text-xs"></i>
+                        </div>
+                        <div class="app-icon-mini bg-purple-500">
+                          <i class="fa-solid fa-users text-white text-xs"></i>
+                        </div>
+                        <div class="app-icon-mini bg-green-500">
+                          <i class="fa-solid fa-table text-white text-xs"></i>
+                        </div>
+                        <div class="app-icon-mini bg-red-500">
+                          <i class="fa-solid fa-file-powerpoint text-white text-xs"></i>
+                        </div>
+                        <div class="app-icon-mini bg-sky-500">
+                          <i class="fa-solid fa-shield-halved text-white text-xs"></i>
+                        </div>
+                      </div>
+                      <div class="col-span-2 flex flex-col gap-2">
+                        <div class="bg-white/10 rounded-lg p-2 flex items-center gap-2">
+                          <div class="w-6 h-6 rounded-full bg-blue-400 flex-shrink-0"></div>
+                          <div class="flex-1"><div class="h-1.5 bg-white/30 rounded w-3/4 mb-1"></div><div class="h-1 bg-white/20 rounded w-1/2"></div></div>
+                        </div>
+                        <div class="bg-primary/30 rounded-lg p-2 flex items-center gap-2">
+                          <div class="w-6 h-6 rounded-full bg-purple-400 flex-shrink-0"></div>
+                          <div class="flex-1"><div class="h-1.5 bg-white/40 rounded w-full mb-1"></div><div class="h-1 bg-white/20 rounded w-2/3"></div></div>
+                        </div>
+                        <div class="bg-white/5 rounded-lg p-2 flex-1 flex items-end gap-1">
+                          <div class="w-4 bg-primary/70 rounded" style="height:50%"></div>
+                          <div class="w-4 bg-primary rounded" style="height:80%"></div>
+                          <div class="w-4 bg-blue-300/70 rounded" style="height:60%"></div>
+                          <div class="w-4 bg-primary/80 rounded" style="height:90%"></div>
+                          <div class="w-4 bg-primary/60 rounded" style="height:70%"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="monitor-stand"></div>
+              </div>
+
+              <!-- Floating feature cards -->
+              <div class="float-card float-card-1 animate-float">
+                <i class="fa-solid fa-wand-magic-sparkles text-purple-400"></i>
+                <div><p class="text-white text-xs font-bold">Copilot AI</p><p class="text-blue-300 text-xs">Active</p></div>
+              </div>
+              <div class="float-card float-card-2 animate-float-delay">
+                <i class="fa-solid fa-shield-halved text-green-400"></i>
+                <div><p class="text-white text-xs font-bold">Zero Trust</p><p class="text-blue-300 text-xs">Protected</p></div>
+              </div>
+              <div class="float-card float-card-3 animate-float">
+                <i class="fa-solid fa-users text-blue-400"></i>
+                <div><p class="text-white text-xs font-bold">12 Online</p><p class="text-blue-300 text-xs">Collaborating</p></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+      <a href="#partners" class="text-blue-300 hover:text-white transition-colors">
+        <i class="fa-solid fa-chevron-down text-xl"></i>
+      </a>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       2. PARTNER TECHNOLOGY SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="partners" class="py-16 bg-gray-50 border-y border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10 fade-in-up">
+        <p class="text-gray-500 text-sm font-semibold tracking-widest uppercase mb-2">Powered by</p>
+        <h2 class="text-2xl sm:text-3xl font-bold text-gray-900">The Full Microsoft Ecosystem</h2>
+        <p class="text-gray-500 mt-2 text-base">Certified expertise across every layer of the Microsoft technology stack</p>
+      </div>
+
+      <div class="flex flex-wrap justify-center items-center gap-4 lg:gap-6">
+
+        <div class="tech-pill">
+          <div class="tech-pill-icon bg-blue-600">
+            <i class="fa-brands fa-microsoft text-white"></i>
+          </div>
+          <span>Microsoft 365</span>
+        </div>
+
+        <div class="tech-pill">
+          <div class="tech-pill-icon bg-purple-600">
+            <i class="fa-solid fa-users-rectangle text-white"></i>
+          </div>
+          <span>Microsoft Teams</span>
+        </div>
+
+        <div class="tech-pill">
+          <div class="tech-pill-icon bg-sky-500">
+            <i class="fa-solid fa-cloud text-white"></i>
+          </div>
+          <span>Microsoft Azure</span>
+        </div>
+
+        <div class="tech-pill">
+          <div class="tech-pill-icon bg-red-600">
+            <i class="fa-solid fa-shield-halved text-white"></i>
+          </div>
+          <span>Microsoft Security</span>
+        </div>
+
+        <div class="tech-pill tech-pill-featured">
+          <div class="tech-pill-icon bg-gradient-to-br from-purple-500 to-pink-500">
+            <i class="fa-solid fa-wand-magic-sparkles text-white"></i>
+          </div>
+          <span>Copilot AI</span>
+        </div>
+
+        <div class="tech-pill">
+          <div class="tech-pill-icon bg-teal-600">
+            <i class="fa-solid fa-share-nodes text-white"></i>
+          </div>
+          <span>SharePoint</span>
+        </div>
+
+        <div class="tech-pill">
+          <div class="tech-pill-icon bg-indigo-600">
+            <i class="fa-solid fa-bolt text-white"></i>
+          </div>
+          <span>Power Platform</span>
+        </div>
+
+      </div>
+
+      <!-- Microsoft Partner badge strip -->
+      <div class="flex flex-wrap justify-center gap-6 mt-10 pt-10 border-t border-gray-200">
+        <div class="flex items-center gap-2 text-gray-500 text-sm font-medium">
+          <i class="fa-solid fa-certificate text-primary"></i> Microsoft Gold Partner
+        </div>
+        <div class="flex items-center gap-2 text-gray-500 text-sm font-medium">
+          <i class="fa-solid fa-medal text-yellow-500"></i> Solutions Partner: Modern Work
+        </div>
+        <div class="flex items-center gap-2 text-gray-500 text-sm font-medium">
+          <i class="fa-solid fa-shield-check text-green-500"></i> Security Specialization
+        </div>
+        <div class="flex items-center gap-2 text-gray-500 text-sm font-medium">
+          <i class="fa-solid fa-star text-purple-500"></i> Copilot Partner Program
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       3. MODERN WORKPLACE VISION
+  ═══════════════════════════════════════════════ -->
+  <section id="vision" class="py-24 bg-dark-bg overflow-hidden relative">
+    <div class="absolute inset-0 hero-grid opacity-30"></div>
+    <div class="absolute top-0 right-0 w-1/2 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Header -->
+      <div class="text-center mb-16 fade-in-up">
+        <span class="inline-block bg-primary/20 text-blue-300 text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4">Our Vision</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+          Building the Workplace of Tomorrow
+        </h2>
+        <p class="text-blue-300 text-lg max-w-2xl mx-auto">
+          Six pillars that define how we transform organisations into agile, intelligent, and people-centred enterprises.
+        </p>
+      </div>
+
+      <!-- 3-column grid (6 items) -->
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="vision-card fade-in-up">
+          <div class="vision-icon bg-gradient-to-br from-blue-500 to-cyan-400">
+            <i class="fa-solid fa-laptop-house"></i>
+          </div>
+          <h3 class="text-white text-xl font-bold mb-2">Hybrid Work Excellence</h3>
+          <p class="text-blue-300 text-sm leading-relaxed">Design flexible, location-agnostic work environments that keep distributed teams connected, engaged, and productive — regardless of where work happens.</p>
+        </div>
+
+        <div class="vision-card fade-in-up" style="animation-delay:.1s">
+          <div class="vision-icon bg-gradient-to-br from-purple-500 to-pink-400">
+            <i class="fa-solid fa-robot"></i>
+          </div>
+          <h3 class="text-white text-xl font-bold mb-2">AI-Powered Productivity</h3>
+          <p class="text-blue-300 text-sm leading-relaxed">Unlock the full power of Microsoft Copilot and embedded AI tools to automate routine tasks, surface insights, and amplify human creativity at scale.</p>
+        </div>
+
+        <div class="vision-card fade-in-up" style="animation-delay:.2s">
+          <div class="vision-icon bg-gradient-to-br from-green-500 to-teal-400">
+            <i class="fa-solid fa-shield-halved"></i>
+          </div>
+          <h3 class="text-white text-xl font-bold mb-2">Secure Collaboration</h3>
+          <p class="text-blue-300 text-sm leading-relaxed">Enable frictionless teamwork with enterprise-grade security, Zero Trust architecture, and compliance frameworks that meet the most demanding regulatory standards.</p>
+        </div>
+
+        <div class="vision-card fade-in-up" style="animation-delay:.3s">
+          <div class="vision-icon bg-gradient-to-br from-orange-500 to-yellow-400">
+            <i class="fa-solid fa-users"></i>
+          </div>
+          <h3 class="text-white text-xl font-bold mb-2">Employee Experience</h3>
+          <p class="text-blue-300 text-sm leading-relaxed">Design digital workplaces that put people first — boosting engagement, reducing friction, and creating environments where talent chooses to stay and thrive.</p>
+        </div>
+
+        <div class="vision-card fade-in-up" style="animation-delay:.4s">
+          <div class="vision-icon bg-gradient-to-br from-indigo-500 to-blue-400">
+            <i class="fa-solid fa-gears"></i>
+          </div>
+          <h3 class="text-white text-xl font-bold mb-2">Intelligent Automation</h3>
+          <p class="text-blue-300 text-sm leading-relaxed">Streamline business processes with Power Automate and AI-driven workflows that eliminate manual effort and accelerate operations across every department.</p>
+        </div>
+
+        <div class="vision-card fade-in-up" style="animation-delay:.5s">
+          <div class="vision-icon bg-gradient-to-br from-teal-500 to-green-400">
+            <i class="fa-solid fa-chart-line"></i>
+          </div>
+          <h3 class="text-white text-xl font-bold mb-2">Data-Driven Insights</h3>
+          <p class="text-blue-300 text-sm leading-relaxed">Transform raw organisational data into actionable intelligence with Power BI, Microsoft Fabric, and real-time dashboards that drive smarter decisions faster.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       4. SERVICES SECTION
+  ═══════════════════════════════════════════════ -->
+  <section id="services" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16 fade-in-up">
+        <span class="inline-block bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4">What We Do</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+          Modern Workplace Services
+        </h2>
+        <p class="text-gray-500 text-lg max-w-2xl mx-auto">
+          End-to-end Microsoft consulting designed to accelerate your transformation journey — from strategy through to ongoing managed services.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+
+        <!-- Card 1 -->
+        <div class="service-card group fade-in-up">
+          <div class="service-icon-wrap bg-gradient-to-br from-primary to-blue-400">
+            <i class="fa-solid fa-compass text-white text-xl"></i>
+          </div>
+          <h3 class="text-gray-900 font-bold text-lg mb-2 group-hover:text-primary transition-colors">Modern Workplace Strategy</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Develop a tailored roadmap for your Microsoft 365 transformation. We align technology investments with your business goals, culture, and workforce needs.</p>
+          <a href="#contact" class="service-link">Learn More <i class="fa-solid fa-arrow-right text-xs ml-1"></i></a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="service-card group fade-in-up" style="animation-delay:.05s">
+          <div class="service-icon-wrap bg-gradient-to-br from-sky-500 to-blue-400">
+            <i class="fa-solid fa-cloud-arrow-up text-white text-xl"></i>
+          </div>
+          <h3 class="text-gray-900 font-bold text-lg mb-2 group-hover:text-primary transition-colors">Microsoft 365 Deployment</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Seamless migration and full-suite deployment of Microsoft 365. From Exchange Online to Teams, SharePoint, OneDrive, and Intune — we handle every workload.</p>
+          <a href="#contact" class="service-link">Learn More <i class="fa-solid fa-arrow-right text-xs ml-1"></i></a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="service-card group fade-in-up" style="animation-delay:.1s">
+          <div class="service-icon-wrap bg-gradient-to-br from-purple-500 to-indigo-400">
+            <i class="fa-solid fa-users-rectangle text-white text-xl"></i>
+          </div>
+          <h3 class="text-gray-900 font-bold text-lg mb-2 group-hover:text-primary transition-colors">Teams Collaboration</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Design and deploy Microsoft Teams environments that maximise collaboration, communication, and productivity across hybrid and remote teams.</p>
+          <a href="#contact" class="service-link">Learn More <i class="fa-solid fa-arrow-right text-xs ml-1"></i></a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="service-card group fade-in-up" style="animation-delay:.15s">
+          <div class="service-icon-wrap bg-gradient-to-br from-red-500 to-orange-400">
+            <i class="fa-solid fa-lock text-white text-xl"></i>
+          </div>
+          <h3 class="text-gray-900 font-bold text-lg mb-2 group-hover:text-primary transition-colors">Security &amp; Compliance</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Protect your digital workplace with Microsoft Defender, Entra ID, Purview, and a Zero Trust security framework customised to your industry requirements.</p>
+          <a href="#contact" class="service-link">Learn More <i class="fa-solid fa-arrow-right text-xs ml-1"></i></a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="service-card group fade-in-up" style="animation-delay:.2s">
+          <div class="service-icon-wrap bg-gradient-to-br from-violet-500 to-purple-400">
+            <i class="fa-solid fa-wand-magic-sparkles text-white text-xl"></i>
+          </div>
+          <h3 class="text-gray-900 font-bold text-lg mb-2 group-hover:text-primary transition-colors">Copilot AI Enablement</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Deploy and optimise Microsoft 365 Copilot, Copilot Studio, and AI-powered workflows to fundamentally change how your employees work and create value.</p>
+          <a href="#contact" class="service-link">Learn More <i class="fa-solid fa-arrow-right text-xs ml-1"></i></a>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="service-card group fade-in-up" style="animation-delay:.25s">
+          <div class="service-icon-wrap bg-gradient-to-br from-teal-500 to-green-400">
+            <i class="fa-solid fa-desktop text-white text-xl"></i>
+          </div>
+          <h3 class="text-gray-900 font-bold text-lg mb-2 group-hover:text-primary transition-colors">Endpoint &amp; Device Management</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">Centralise device management with Microsoft Intune, Windows Autopilot, and modern endpoint security across every device and form factor in your fleet.</p>
+          <a href="#contact" class="service-link">Learn More <i class="fa-solid fa-arrow-right text-xs ml-1"></i></a>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="service-card group fade-in-up" style="animation-delay:.3s">
+          <div class="service-icon-wrap bg-gradient-to-br from-orange-500 to-amber-400">
+            <i class="fa-solid fa-headset text-white text-xl"></i>
+          </div>
+          <h3 class="text-gray-900 font-bold text-lg mb-2 group-hover:text-primary transition-colors">Managed Workplace Services</h3>
+          <p class="text-gray-500 text-sm leading-relaxed mb-4">24/7 management, proactive monitoring, and continuous optimisation of your Microsoft 365 environment — freeing your team to focus on business outcomes.</p>
+          <a href="#contact" class="service-link">Learn More <i class="fa-solid fa-arrow-right text-xs ml-1"></i></a>
+        </div>
+
+        <!-- Card 8 — CTA card -->
+        <div class="service-card-cta fade-in-up" style="animation-delay:.35s">
+          <i class="fa-solid fa-arrow-right-arrow-left text-4xl text-white/60 mb-4"></i>
+          <h3 class="text-white font-bold text-lg mb-2">Not sure where to start?</h3>
+          <p class="text-blue-200 text-sm mb-6 leading-relaxed">Book a free 30-minute discovery call with one of our Microsoft experts.</p>
+          <a href="#contact" class="bg-white text-navy font-semibold text-sm px-6 py-3 rounded-lg hover:bg-blue-50 transition-colors inline-block">Book Discovery Call</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       5. BUSINESS OUTCOMES
+  ═══════════════════════════════════════════════ -->
+  <section id="outcomes" class="py-24 outcomes-bg relative overflow-hidden">
+    <div class="absolute inset-0 hero-grid opacity-20"></div>
+    <div class="absolute -top-32 -left-32 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-32 -right-32 w-96 h-96 bg-purple-600/10 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16 fade-in-up">
+        <span class="inline-block bg-white/10 text-blue-300 text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4 border border-white/10">Measurable Impact</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+          Business Outcomes That Matter
+        </h2>
+        <p class="text-blue-300 text-lg max-w-2xl mx-auto">
+          Our clients achieve measurable results within 90 days. Here's what transformation delivers in practice.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="outcome-card fade-in-up">
+          <div class="outcome-icon"><i class="fa-solid fa-arrow-trend-up"></i></div>
+          <div class="counter text-5xl font-black text-white mb-1" data-target="40">0</div>
+          <div class="text-accent font-bold text-lg mb-2">% Productivity Increase</div>
+          <p class="text-blue-300 text-sm">Employees complete tasks faster with AI-assisted tools and streamlined workflows inside Microsoft 365.</p>
+        </div>
+
+        <div class="outcome-card fade-in-up" style="animation-delay:.1s">
+          <div class="outcome-icon"><i class="fa-solid fa-bolt"></i></div>
+          <div class="counter text-5xl font-black text-white mb-1" data-target="60">0</div>
+          <div class="text-accent font-bold text-lg mb-2">% Faster IT Resolution</div>
+          <p class="text-blue-300 text-sm">Unified endpoint management and self-service capabilities dramatically cut helpdesk resolution times.</p>
+        </div>
+
+        <div class="outcome-card fade-in-up" style="animation-delay:.2s">
+          <div class="outcome-icon"><i class="fa-solid fa-circle-dollar-to-slot"></i></div>
+          <div class="counter text-5xl font-black text-white mb-1" data-target="35">0</div>
+          <div class="text-accent font-bold text-lg mb-2">% Reduction in IT Costs</div>
+          <p class="text-blue-300 text-sm">Rationalise legacy tooling, consolidate licences, and reduce operational overhead with our managed service model.</p>
+        </div>
+
+        <div class="outcome-card fade-in-up" style="animation-delay:.3s">
+          <div class="outcome-icon"><i class="fa-solid fa-server"></i></div>
+          <div class="counter-decimal text-5xl font-black text-white mb-1" data-target="99.9">0</div>
+          <div class="text-accent font-bold text-lg mb-2">% Uptime SLA</div>
+          <p class="text-blue-300 text-sm">Enterprise-grade availability backed by Microsoft's global cloud infrastructure and our proactive monitoring.</p>
+        </div>
+
+        <div class="outcome-card fade-in-up" style="animation-delay:.4s">
+          <div class="outcome-icon"><i class="fa-solid fa-user-plus"></i></div>
+          <div class="counter text-5xl font-black text-white mb-1" data-target="50">0</div>
+          <div class="text-accent font-bold text-lg mb-2">% Faster Onboarding</div>
+          <p class="text-blue-300 text-sm">Windows Autopilot and automated provisioning get new hires productive from day one — from any location.</p>
+        </div>
+
+        <div class="outcome-card fade-in-up" style="animation-delay:.5s">
+          <div class="outcome-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="counter text-5xl font-black text-white mb-1" data-target="75">0</div>
+          <div class="text-accent font-bold text-lg mb-2">% Improved Security Posture</div>
+          <p class="text-blue-300 text-sm">Zero Trust framework, Conditional Access, and Microsoft Defender reduce attack surface and incident response times.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       6. SOLUTION ARCHITECTURE
+  ═══════════════════════════════════════════════ -->
+  <section id="architecture" class="py-24 bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16 fade-in-up">
+        <span class="inline-block bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4">Technology Stack</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+          Microsoft Modern Workplace Architecture
+        </h2>
+        <p class="text-gray-500 text-lg max-w-2xl mx-auto">
+          A fully integrated, cloud-first technology stack that connects every layer of your digital workplace — from users to automation.
+        </p>
+      </div>
+
+      <div class="max-w-3xl mx-auto">
+
+        <!-- Architecture Stack -->
+        <div class="arch-stack">
+
+          <div class="arch-layer arch-layer-1 fade-in-up">
+            <div class="arch-layer-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="arch-layer-content">
+              <h4>Users &amp; Identity</h4>
+              <p>Microsoft Entra ID (Azure AD) · Single Sign-On · Multi-Factor Authentication · Conditional Access</p>
+            </div>
+            <div class="arch-layer-badge">Foundation</div>
+          </div>
+
+          <div class="arch-connector"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="arch-layer arch-layer-2 fade-in-up" style="animation-delay:.1s">
+            <div class="arch-layer-icon"><i class="fa-solid fa-laptop"></i></div>
+            <div class="arch-layer-content">
+              <h4>Devices &amp; Endpoints</h4>
+              <p>Windows 11 · iOS &amp; Android · Microsoft Intune · Windows Autopilot · Surface devices</p>
+            </div>
+            <div class="arch-layer-badge">Managed</div>
+          </div>
+
+          <div class="arch-connector"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="arch-layer arch-layer-3 fade-in-up" style="animation-delay:.2s">
+            <div class="arch-layer-icon"><i class="fa-brands fa-microsoft"></i></div>
+            <div class="arch-layer-content">
+              <h4>Microsoft 365 Core</h4>
+              <p>Exchange Online · Microsoft Teams · SharePoint · OneDrive · Microsoft 365 Apps</p>
+            </div>
+            <div class="arch-layer-badge">Productivity</div>
+          </div>
+
+          <div class="arch-connector"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="arch-layer arch-layer-4 fade-in-up" style="animation-delay:.3s">
+            <div class="arch-layer-icon"><i class="fa-solid fa-shield-halved"></i></div>
+            <div class="arch-layer-content">
+              <h4>Security &amp; Compliance</h4>
+              <p>Microsoft Defender · Microsoft Purview · Sentinel · Information Protection · Compliance Manager</p>
+            </div>
+            <div class="arch-layer-badge">Protected</div>
+          </div>
+
+          <div class="arch-connector"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="arch-layer arch-layer-5 fade-in-up" style="animation-delay:.4s">
+            <div class="arch-layer-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <div class="arch-layer-content">
+              <h4>AI &amp; Intelligence</h4>
+              <p>Microsoft 365 Copilot · Copilot Studio · Azure OpenAI · Power BI · Microsoft Fabric</p>
+            </div>
+            <div class="arch-layer-badge">Intelligent</div>
+          </div>
+
+          <div class="arch-connector"><i class="fa-solid fa-chevron-down"></i></div>
+
+          <div class="arch-layer arch-layer-6 fade-in-up" style="animation-delay:.5s">
+            <div class="arch-layer-icon"><i class="fa-solid fa-gears"></i></div>
+            <div class="arch-layer-content">
+              <h4>Automation &amp; Integration</h4>
+              <p>Power Automate · Power Apps · Logic Apps · Azure Integration Services · Microsoft Graph API</p>
+            </div>
+            <div class="arch-layer-badge">Automated</div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       7. CLIENT SUCCESS STORIES
+  ═══════════════════════════════════════════════ -->
+  <section id="case-studies" class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16 fade-in-up">
+        <span class="inline-block bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4">Client Stories</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
+          Transformations We've Delivered
+        </h2>
+        <p class="text-gray-500 text-lg max-w-2xl mx-auto">
+          Real-world outcomes from organisations that chose CloudSync to lead their modern workplace journey.
+        </p>
+      </div>
+
+      <div class="grid lg:grid-cols-3 gap-8">
+
+        <!-- Healthcare -->
+        <div class="case-card fade-in-up group">
+          <div class="case-card-header bg-gradient-to-br from-teal-500 to-cyan-600">
+            <div class="case-card-industry-icon">
+              <i class="fa-solid fa-hospital text-white text-2xl"></i>
+            </div>
+            <div>
+              <p class="text-white/70 text-xs font-semibold uppercase tracking-wider">Industry</p>
+              <h3 class="text-white text-xl font-bold">Healthcare</h3>
+            </div>
+            <div class="ml-auto">
+              <span class="bg-white/20 text-white text-xs font-medium px-3 py-1 rounded-full">500+ Facilities</span>
+            </div>
+          </div>
+
+          <div class="case-card-body">
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-triangle-exclamation text-orange-400"></i> Challenge</div>
+              <p>Siloed clinical communication, paper-based patient workflows, and critical security gaps across a network of distributed healthcare facilities — putting patient data and HIPAA compliance at risk.</p>
+            </div>
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-lightbulb text-primary"></i> Solution</div>
+              <p>Full Microsoft 365 deployment with HIPAA-compliant security framework (Purview + Defender), Teams for clinical collaboration, and Power Automate for patient intake workflows.</p>
+            </div>
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-chart-bar text-green-500"></i> Results</div>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <span class="result-chip">45% faster patient intake</span>
+                <span class="result-chip">60% fewer security incidents</span>
+                <span class="result-chip">$2.1M annual savings</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Manufacturing -->
+        <div class="case-card fade-in-up" style="animation-delay:.15s">
+          <div class="case-card-header bg-gradient-to-br from-blue-600 to-indigo-700">
+            <div class="case-card-industry-icon">
+              <i class="fa-solid fa-industry text-white text-2xl"></i>
+            </div>
+            <div>
+              <p class="text-white/70 text-xs font-semibold uppercase tracking-wider">Industry</p>
+              <h3 class="text-white text-xl font-bold">Manufacturing</h3>
+            </div>
+            <div class="ml-auto">
+              <span class="bg-white/20 text-white text-xs font-medium px-3 py-1 rounded-full">12,000 Employees</span>
+            </div>
+          </div>
+
+          <div class="case-card-body">
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-triangle-exclamation text-orange-400"></i> Challenge</div>
+              <p>Disconnected shop floor teams relying on legacy communication tools, delayed production reporting, and no real-time visibility across 40 global manufacturing plants.</p>
+            </div>
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-lightbulb text-primary"></i> Solution</div>
+              <p>Microsoft Teams Rooms deployment across all facilities, Power BI operational dashboards, Copilot AI for production intelligence, and Frontline Worker capabilities in Teams.</p>
+            </div>
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-chart-bar text-green-500"></i> Results</div>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <span class="result-chip">30% efficiency improvement</span>
+                <span class="result-chip">Real-time visibility: 40 plants</span>
+                <span class="result-chip">25% cost reduction</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Financial Services -->
+        <div class="case-card fade-in-up" style="animation-delay:.3s">
+          <div class="case-card-header bg-gradient-to-br from-violet-600 to-purple-700">
+            <div class="case-card-industry-icon">
+              <i class="fa-solid fa-building-columns text-white text-2xl"></i>
+            </div>
+            <div>
+              <p class="text-white/70 text-xs font-semibold uppercase tracking-wider">Industry</p>
+              <h3 class="text-white text-xl font-bold">Financial Services</h3>
+            </div>
+            <div class="ml-auto">
+              <span class="bg-white/20 text-white text-xs font-medium px-3 py-1 rounded-full">3,000 Employees</span>
+            </div>
+          </div>
+
+          <div class="case-card-body">
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-triangle-exclamation text-orange-400"></i> Challenge</div>
+              <p>Stringent FCA and GDPR compliance requirements, sprawling unmanaged data, and the inability to enable secure hybrid work for a globally distributed investment firm.</p>
+            </div>
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-lightbulb text-primary"></i> Solution</div>
+              <p>Microsoft Purview for compliance and data governance, Entra ID Zero Trust deployment, full Microsoft 365 E5 rollout, and Communications Compliance for regulatory recording.</p>
+            </div>
+            <div class="case-section">
+              <div class="case-label"><i class="fa-solid fa-chart-bar text-green-500"></i> Results</div>
+              <div class="flex flex-wrap gap-2 mt-2">
+                <span class="result-chip">100% regulatory compliance</span>
+                <span class="result-chip">Hybrid work for all staff</span>
+                <span class="result-chip">Zero breaches: 24 months</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-12">
+        <a href="#contact" class="inline-flex items-center gap-2 text-primary font-semibold hover:text-primary-dark transition-colors">
+          View all client stories <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       8. CONSULTING PROCESS
+  ═══════════════════════════════════════════════ -->
+  <section id="process" class="py-24 process-bg relative overflow-hidden">
+    <div class="absolute inset-0 hero-grid opacity-20"></div>
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <div class="text-center mb-16 fade-in-up">
+        <span class="inline-block bg-white/10 text-blue-300 text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-4 border border-white/10">How We Work</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-4">
+          Our Transformation Journey
+        </h2>
+        <p class="text-blue-300 text-lg max-w-2xl mx-auto">
+          A proven five-step methodology that minimises disruption and maximises adoption — delivering value at every stage.
+        </p>
+      </div>
+
+      <!-- Desktop: Horizontal Timeline -->
+      <div class="hidden lg:flex items-start gap-0 relative">
+        <!-- Connector line -->
+        <div class="absolute top-10 left-[10%] right-[10%] h-0.5 bg-gradient-to-r from-primary via-purple-500 to-accent z-0"></div>
+
+        <div class="flex-1 relative z-10 px-3 fade-in-up">
+          <div class="process-step-circle bg-primary text-white">1</div>
+          <div class="process-step-card mt-6">
+            <i class="fa-solid fa-magnifying-glass text-primary text-xl mb-3"></i>
+            <h4 class="text-white font-bold text-base mb-2">Discovery</h4>
+            <p class="text-blue-300 text-xs leading-relaxed">Stakeholder workshops, workforce surveys, and technology audits to deeply understand your business goals and current state.</p>
+          </div>
+        </div>
+
+        <div class="flex-1 relative z-10 px-3 fade-in-up" style="animation-delay:.1s">
+          <div class="process-step-circle bg-blue-500 text-white">2</div>
+          <div class="process-step-card mt-6">
+            <i class="fa-solid fa-clipboard-check text-blue-400 text-xl mb-3"></i>
+            <h4 class="text-white font-bold text-base mb-2">Assessment</h4>
+            <p class="text-blue-300 text-xs leading-relaxed">Evaluate your Microsoft licence estate, infrastructure readiness, security posture, and adoption maturity with detailed gap analysis.</p>
+          </div>
+        </div>
+
+        <div class="flex-1 relative z-10 px-3 fade-in-up" style="animation-delay:.2s">
+          <div class="process-step-circle bg-purple-500 text-white">3</div>
+          <div class="process-step-card mt-6">
+            <i class="fa-solid fa-pencil-ruler text-purple-400 text-xl mb-3"></i>
+            <h4 class="text-white font-bold text-base mb-2">Design</h4>
+            <p class="text-blue-300 text-xs leading-relaxed">Create your tailored modern workplace blueprint: architecture diagrams, migration playbooks, change management, and governance frameworks.</p>
+          </div>
+        </div>
+
+        <div class="flex-1 relative z-10 px-3 fade-in-up" style="animation-delay:.3s">
+          <div class="process-step-circle bg-accent text-white">4</div>
+          <div class="process-step-card mt-6">
+            <i class="fa-solid fa-rocket text-accent text-xl mb-3"></i>
+            <h4 class="text-white font-bold text-base mb-2">Implementation</h4>
+            <p class="text-blue-300 text-xs leading-relaxed">Phased deployment using a zero-disruption methodology with dedicated training, adoption programmes, and hypercare support at every step.</p>
+          </div>
+        </div>
+
+        <div class="flex-1 relative z-10 px-3 fade-in-up" style="animation-delay:.4s">
+          <div class="process-step-circle bg-green-500 text-white">5</div>
+          <div class="process-step-card mt-6">
+            <i class="fa-solid fa-headset text-green-400 text-xl mb-3"></i>
+            <h4 class="text-white font-bold text-base mb-2">Managed Services</h4>
+            <p class="text-blue-300 text-xs leading-relaxed">Ongoing 24/7 monitoring, proactive optimisation, licence management, and continuous improvement — your dedicated Microsoft team, always on.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Mobile: Vertical Timeline -->
+      <div class="lg:hidden flex flex-col gap-6">
+        <div class="flex gap-4 items-start fade-in-up">
+          <div class="process-step-circle-sm bg-primary text-white flex-shrink-0">1</div>
+          <div>
+            <h4 class="text-white font-bold mb-1">Discovery</h4>
+            <p class="text-blue-300 text-sm">Stakeholder workshops and technology audits to understand your goals and current state.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start fade-in-up">
+          <div class="process-step-circle-sm bg-blue-500 text-white flex-shrink-0">2</div>
+          <div>
+            <h4 class="text-white font-bold mb-1">Assessment</h4>
+            <p class="text-blue-300 text-sm">Evaluate licence estate, infrastructure, and security posture with detailed gap analysis.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start fade-in-up">
+          <div class="process-step-circle-sm bg-purple-500 text-white flex-shrink-0">3</div>
+          <div>
+            <h4 class="text-white font-bold mb-1">Design</h4>
+            <p class="text-blue-300 text-sm">Build your tailored blueprint: architecture, migration playbooks, and governance frameworks.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start fade-in-up">
+          <div class="process-step-circle-sm bg-accent text-white flex-shrink-0">4</div>
+          <div>
+            <h4 class="text-white font-bold mb-1">Implementation</h4>
+            <p class="text-blue-300 text-sm">Phased deployment with training, adoption programmes, and hypercare support.</p>
+          </div>
+        </div>
+        <div class="flex gap-4 items-start fade-in-up">
+          <div class="process-step-circle-sm bg-green-500 text-white flex-shrink-0">5</div>
+          <div>
+            <h4 class="text-white font-bold mb-1">Managed Services</h4>
+            <p class="text-blue-300 text-sm">24/7 monitoring, optimisation, and continuous improvement — always on.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       9. CALL TO ACTION
+  ═══════════════════════════════════════════════ -->
+  <section id="contact" class="py-24 cta-bg relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-accent via-orange-500 to-amber-500 opacity-90"></div>
+    <div class="absolute inset-0 hero-grid opacity-10"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-white/10 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="fade-in-up">
+        <span class="inline-block bg-white/20 text-white text-xs font-bold tracking-widest uppercase px-4 py-1.5 rounded-full mb-6">Take the Next Step</span>
+        <h2 class="text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-bold text-white mb-6 leading-tight">
+          Ready to Transform<br />Your Workplace?
+        </h2>
+        <p class="text-white/80 text-lg sm:text-xl mb-10 max-w-2xl mx-auto leading-relaxed">
+          Join 500+ organisations that have modernised their workplace with CloudSync. Start with a free 30-minute consultation — no commitment required.
+        </p>
+
+        <div class="flex flex-wrap justify-center gap-4 mb-12">
+          <a href="mailto:hello@cloudsync.com" class="bg-white text-orange-600 font-bold text-base px-8 py-4 rounded-xl shadow-xl hover:shadow-2xl hover:-translate-y-0.5 transition-all flex items-center gap-2">
+            <i class="fa-solid fa-calendar-check"></i> Schedule a Consultation
+          </a>
+          <a href="mailto:sales@cloudsync.com" class="border-2 border-white text-white font-bold text-base px-8 py-4 rounded-xl hover:bg-white hover:text-orange-600 transition-all flex items-center gap-2">
+            <i class="fa-solid fa-phone"></i> Contact Sales
+          </a>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-8 text-white/70 text-sm">
+          <div class="flex items-center gap-2"><i class="fa-solid fa-check text-white"></i> No obligation</div>
+          <div class="flex items-center gap-2"><i class="fa-solid fa-check text-white"></i> 30-minute session</div>
+          <div class="flex items-center gap-2"><i class="fa-solid fa-check text-white"></i> Expert consultant assigned</div>
+          <div class="flex items-center gap-2"><i class="fa-solid fa-check text-white"></i> Same-day response</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══════════════════════════════════════════════
+       10. FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer id="footer" class="bg-dark-bg text-gray-400">
+
+    <!-- Main footer -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <div class="grid lg:grid-cols-5 gap-10">
+
+        <!-- Brand column -->
+        <div class="lg:col-span-2">
+          <a href="#" class="flex items-center gap-3 mb-4">
+            <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-primary to-blue-400 flex items-center justify-center">
+              <i class="fa-solid fa-cloud text-white text-sm"></i>
+            </div>
+            <div>
+              <span class="block text-white font-bold text-xl">CloudSync</span>
+              <span class="block text-blue-400 text-xs tracking-widest uppercase">Microsoft Solutions Partner</span>
+            </div>
+          </a>
+          <p class="text-gray-500 text-sm leading-relaxed mb-6 max-w-sm">
+            We help enterprises unlock human potential through intelligent Microsoft technology — from strategy to managed services.
+          </p>
+          <div class="flex gap-3">
+            <a href="#" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          </div>
+        </div>
+
+        <!-- Services -->
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Services</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#services" class="footer-link">M365 Consulting</a></li>
+            <li><a href="#services" class="footer-link">Teams Solutions</a></li>
+            <li><a href="#services" class="footer-link">Security &amp; Compliance</a></li>
+            <li><a href="#services" class="footer-link">Copilot Enablement</a></li>
+            <li><a href="#services" class="footer-link">Endpoint Management</a></li>
+            <li><a href="#services" class="footer-link">Managed Services</a></li>
+          </ul>
+        </div>
+
+        <!-- Industries -->
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Industries</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#case-studies" class="footer-link">Healthcare</a></li>
+            <li><a href="#case-studies" class="footer-link">Manufacturing</a></li>
+            <li><a href="#case-studies" class="footer-link">Financial Services</a></li>
+            <li><a href="#case-studies" class="footer-link">Retail</a></li>
+            <li><a href="#case-studies" class="footer-link">Government</a></li>
+            <li><a href="#case-studies" class="footer-link">Education</a></li>
+          </ul>
+        </div>
+
+        <!-- Company & Resources -->
+        <div>
+          <h4 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Company</h4>
+          <ul class="space-y-2.5 text-sm mb-8">
+            <li><a href="#" class="footer-link">About Us</a></li>
+            <li><a href="#" class="footer-link">Leadership</a></li>
+            <li><a href="#" class="footer-link">Careers</a></li>
+            <li><a href="#" class="footer-link">Partners</a></li>
+            <li><a href="#contact" class="footer-link">Contact Us</a></li>
+          </ul>
+          <h4 class="text-white font-semibold text-sm mb-4 uppercase tracking-wider">Resources</h4>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#" class="footer-link">Blog</a></li>
+            <li><a href="#" class="footer-link">Case Studies</a></li>
+            <li><a href="#" class="footer-link">Whitepapers</a></li>
+            <li><a href="#" class="footer-link">Webinars</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="border-t border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-600">
+        <span>&copy; 2024 CloudSync Ltd. All rights reserved. Not affiliated with Microsoft Corporation.</span>
+        <div class="flex gap-6">
+          <a href="#" class="hover:text-gray-400 transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-gray-400 transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-gray-400 transition-colors">Cookie Settings</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Custom JS -->
+  <script src="js/main.js"></script>
+</body>
+</html>
